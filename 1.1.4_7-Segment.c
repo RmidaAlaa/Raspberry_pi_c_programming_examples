@@ -4,7 +4,6 @@
 * E-mail      : ala.rmida.ingen@gmail.com
 * website     : https://ala-rmida-ann1998.netlify.app/
 **********************************************************************/
-*
 #include <wiringPi.h>
 #include <stdio.h>
 
